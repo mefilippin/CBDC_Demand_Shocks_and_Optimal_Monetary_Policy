@@ -1,0 +1,50 @@
+\begin{table}[!htbp]
+\centering
+\caption{Simulation diagnostics for the welfare comparisons}
+\label{tab:welfare_diagnostics}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{threeparttable}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule \toprule
+ & \multicolumn{3}{c}{Paths with violations lasting} & \multicolumn{2}{c}{Invalid quarters} & \multicolumn{1}{c@{}}{Residual probes} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+ & $\geq 1$ qtr & $\geq 2$ qtrs & $\geq 4$ qtrs & Count & \multicolumn{1}{c}{\%} & Evaluable (of 113) \\
+\midrule
+\multicolumn{7}{@{}l}{Monopolistic banks} \\
+\multicolumn{7}{@{}l}{\quad Baseline $\bar{\lambda}=1$} \\
+\qquad Constant spread & {{MBANK_base/constant_spread}} \\
+\qquad Non-interest-bearing & {{MBANK_base/fixed_rate}} \\
+\qquad Responsive spread & {{MBANK_base/logit_spread}} \\
+\multicolumn{7}{@{}l}{\quad Low $\bar{\lambda}=0.9$} \\
+\qquad Constant spread & {{MBANK_lowl/constant_spread}} \\
+\qquad Non-interest-bearing & {{MBANK_lowl/fixed_rate}} \\
+\qquad Responsive spread & {{MBANK_lowl/logit_spread}} \\
+\multicolumn{7}{@{}l}{\quad High $\bar{\lambda}=1.1$} \\
+\qquad Constant spread & {{MBANK_highl/constant_spread}} \\
+\qquad Non-interest-bearing & {{MBANK_highl/fixed_rate}} \\
+\qquad Responsive spread & {{MBANK_highl/logit_spread}} \\
+\midrule
+\multicolumn{7}{@{}l}{Competitive banks} \\
+\multicolumn{7}{@{}l}{\quad Baseline $\bar{\lambda}=1$} \\
+\qquad Constant spread & {{CBANK_base/constant_spread}} \\
+\qquad Non-interest-bearing & {{CBANK_base/fixed_rate}} \\
+\qquad Responsive spread & {{CBANK_base/logit_spread}} \\
+\multicolumn{7}{@{}l}{\quad Low $\bar{\lambda}=0.9$} \\
+\qquad Constant spread & {{CBANK_lowl/constant_spread}} \\
+\qquad Non-interest-bearing & {{CBANK_lowl/fixed_rate}} \\
+\qquad Responsive spread & {{CBANK_lowl/logit_spread}} \\
+\multicolumn{7}{@{}l}{\quad High $\bar{\lambda}=1.1$} \\
+\qquad Constant spread & {{CBANK_highl/constant_spread}} \\
+\qquad Non-interest-bearing & {{CBANK_highl/fixed_rate}} \\
+\qquad Responsive spread & {{CBANK_highl/logit_spread}} \\
+\bottomrule
+\end{tabular*}
+\smallskip
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item \textit{Note}: Each regime has 256 simulated paths of 800 quarters. A quarter is invalid if any allocation restriction is violated. The path columns count paths with at least one violation lasting the indicated number of consecutive quarters; a path can appear in more than one column. Percentages use all 204{,}800 quarters. Evaluable probes are states where the original equation residuals can be computed. The fixed-bond and joint exercises (Tables \ref{opt_mp} and \ref{opt_mp_joint}) yield identical diagnostics.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

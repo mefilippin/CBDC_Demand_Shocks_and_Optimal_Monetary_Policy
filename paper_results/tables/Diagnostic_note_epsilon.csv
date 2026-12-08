@@ -1,0 +1,5 @@
+PaperRow,FixedBondCEPercent,JointCEPercent
+MBANK/fixed_rate,0.002632,0.002518
+MBANK/logit_spread,0.002616,0.002513
+CBANK/fixed_rate,0.006241,0.005991
+CBANK/logit_spread,0.027978,0.367466

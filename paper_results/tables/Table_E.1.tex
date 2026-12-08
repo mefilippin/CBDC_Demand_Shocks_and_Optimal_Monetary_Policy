@@ -1,0 +1,22 @@
+\begin{threeparttable}
+\begin{tabular}{lcc}
+\toprule \toprule
+ & \specialcell{Non-interest-bearing\\CBDC} & \specialcell{Optimized responsive\\spread} \\
+\midrule
+\multicolumn{3}{l}{Monopolistic banks}\\
+\quad Baseline $\bar{\epsilon}=1/6$ & 0.003125 & 0.003152 \\
+\quad $\bar{\epsilon}=1/3$ & \multicolumn{2}{c}{\hyperlink{note:epsilon_welfare}{\textit{See diagnostic note}}} \\
+\quad $\bar{\epsilon}=1/20$ & 0.003315 & 0.003737 \\
+\midrule
+\multicolumn{3}{l}{Competitive banks}\\
+\quad Baseline $\bar{\epsilon}=1/6$ & 0.000677 & 0.005076 \\
+\quad $\bar{\epsilon}=1/3$ & \multicolumn{2}{c}{\hyperlink{note:epsilon_welfare}{\textit{See diagnostic note}}} \\
+\quad $\bar{\epsilon}=1/20$ & $1.98\times10^{-10}$ & $1.82\times10^{-9}$ \\
+\bottomrule
+\end{tabular}
+\end{threeparttable}
+\vskip 0.5em
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Note}: Consumption-equivalent welfare gains in percent relative to constant spread within each row, based on conditional second-order welfare. Compensation changes deterministic consumption while holding liquidity services and labor fixed. The bond rule is selected under non-interest-bearing CBDC and held fixed across regimes. Responsive-spread feedback coefficients are optimized with smoothing fixed at $0.5$. Steady-state benefit is $\bar{\lambda}=1$. Entries are rounded to six decimal places; near-zero gains use three significant digits in scientific notation. At $\bar{\epsilon}=1/3$, see the diagnostic note in Appendix \ref{sec:app:sensitivity:welfare}.
+\end{minipage}

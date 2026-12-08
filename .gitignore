@@ -1,0 +1,26 @@
+# Output of replicate.m (paper_results/ holds the published results and is tracked)
+/results/
+
+# Dynare files created if a .mod file is run inside the package
++*/
+!/experiments/+sensitivity/
+!/reporting/+sensitivity/
+*.log
+*_dynamic.m
+*_static.m
+*_set_auxiliary_variables.m
+*_results.mat
+*.driver
+given.inc
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

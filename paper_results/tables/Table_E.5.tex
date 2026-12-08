@@ -1,0 +1,49 @@
+\begin{table}[!htbp]
+\centering
+\caption{Epsilon sensitivity: simulation diagnostics with joint policy optimization}
+\label{tab:epsilon_joint_diagnostics}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule \toprule
+ & \multicolumn{3}{c}{Paths with violations lasting} & \multicolumn{2}{c}{Invalid quarters} & \multicolumn{1}{c@{}}{Residual probes} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+ & $\geq 1$ qtr & $\geq 2$ qtrs & $\geq 4$ qtrs & Count & \multicolumn{1}{c}{\%} & Evaluable (of 113) \\
+\midrule
+\multicolumn{7}{@{}l}{Monopolistic banks} \\
+\multicolumn{7}{@{}l}{\quad Baseline $\bar{\epsilon}=1/6$} \\
+\qquad Constant spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\qquad Non-interest-bearing & 7 & 1 & 0 & 8 & 0.0039 & 113 \\
+\qquad Responsive spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\multicolumn{7}{@{}l}{\quad $\bar{\epsilon}=1/3$} \\
+\qquad Constant spread & 185 & 111 & 44 & 879 & 0.4292 & 112 \\
+\qquad Non-interest-bearing & 229 & 164 & 67 & 1{,}324 & 0.6465 & 104 \\
+\qquad Responsive spread & 194 & 124 & 54 & 996 & 0.4863 & 110 \\
+\multicolumn{7}{@{}l}{\quad $\bar{\epsilon}=1/20$} \\
+\qquad Constant spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\qquad Non-interest-bearing & 4 & 1 & 0 & 5 & 0.0024 & 113 \\
+\qquad Responsive spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\midrule
+\multicolumn{7}{@{}l}{Competitive banks} \\
+\multicolumn{7}{@{}l}{\quad Baseline $\bar{\epsilon}=1/6$} \\
+\qquad Constant spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\qquad Non-interest-bearing & 74 & 19 & 0 & 117 & 0.0571 & 110 \\
+\qquad Responsive spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\multicolumn{7}{@{}l}{\quad $\bar{\epsilon}=1/3$} \\
+\qquad Constant spread & 33 & 10 & 2 & 65 & 0.0317 & 113 \\
+\qquad Non-interest-bearing & 188 & 83 & 13 & 523 & 0.2554 & 103 \\
+\qquad Responsive spread & 256 & 256 & 256 & 185{,}539 & 90.5952 & 0 \\
+\multicolumn{7}{@{}l}{\quad $\bar{\epsilon}=1/20$} \\
+\qquad Constant spread & 0 & 0 & 0 & 0 & 0.0000 & 113 \\
+\qquad Non-interest-bearing & 187 & 48 & 2 & 438 & 0.2139 & 103 \\
+\qquad Responsive spread & 1 & 0 & 0 & 1 & 0.0005 & 113 \\
+\bottomrule
+\end{tabular}
+\end{threeparttable}
+\vskip 0.5em
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Note}: Each regime has 256 simulated paths of 800 quarters. A quarter is invalid if any allocation restriction is violated. The path columns count paths with at least one violation lasting the indicated number of consecutive quarters; a path can appear in more than one column. Percentages use all 204{,}800 quarters. Evaluable probes are states where the original equation residuals can be computed. Steady-state CBDC benefit is $\bar{\lambda}=1$. The bond rule is optimized within each regime, jointly with spread feedback under responsive spread.
+\end{minipage}
+\end{table}

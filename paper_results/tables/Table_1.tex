@@ -1,0 +1,38 @@
+\begin{threeparttable}
+    \begin{tabular}{l*{4}{c}}
+    \toprule \toprule
+    \multicolumn{1}{c}{Parameter}&\multicolumn{1}{c}{Value}&\multicolumn{1}{c}{Source/Motivation}& \multicolumn{1}{c}{Description}\\
+    \midrule
+    \multicolumn{3}{l}{Households}\\
+    $\beta$ & $0.99$ & Standard & Discount factor\\
+    $\sigma$ & $1$ & Standard & Risk aversion \\
+    $\psi$ & $4.55$ & \textcite{Piazzesi2022_money} & Inv. elast. of sub. $c$ and $z$ \\
+    $\iota$ & $1.0$ & \textcite{Chetty2011} & Inverse Frisch elasticity\\
+    $v$ & $0.0813$ & $z/y=1.04$ [\textcite{bayer}] & Liquidity utility weight \\
+    $\xi$ & $9.36$ & $l=1/3$ & Labor disutility\\
+    $\bar{\lambda}$ & $1$ & Assumption & Benefit of CBDC\\
+    $\bar{\epsilon}$ & $1/6$ & \textcite{Bacchetta2025} & Inv. elast. of sub. $m$ and $n$\\
+    \midrule
+    \multicolumn{3}{l}{Banks}\\
+    $\phi$ & $0.000842$ & $\zeta=0.1945$ [\textcite{Niepelt2024}] & Operating cost \\
+    $\varphi$ & $1.503$ & \textcite{Niepelt2024} & Operating cost \\
+    $e_b$ & $1.38$ & $k^b/k=0.3$ & Equity\\
+    \midrule
+    \multicolumn{2}{l}{Firms}\\
+    $\alpha$ & $0.30$ & Standard & Capital share of output\\
+    $\delta$ & $0.025$ & Standard & Capital depreciation rate\\
+    $\theta$ & $0.75$ & Standard & Probability of fixed price\\
+    $\bar{\eta}$ & $1/11$ & Standard & Inv. elast. of sub. between goods\\
+    $\theta_c$ & $10$ & Standard & Investment adjustment cost\\
+    $\bar{a}$ & $1$ & Standard & Productivity\\
+    \midrule
+    \multicolumn{3}{l}{Government}\\
+    $\mu_r$ & $0.000315$ & \textcite{Niepelt2024} & Reserves cost\\
+    $\mu_m$ & $0.001981$ & $\mu_m=(\omega+\zeta\mu_r)\lambda$ & CBDC cost\\
+    $\bar{\pi}$ & $1$ & Standard & Inflation target \\
+    $\bar{R}^r$ & $1.005$ & $\chi^r=0.00497$ [\textcite{Niepelt2024}] & Reserve rate\\
+    $\bar{R}^m$ & $1$ & Assumption & CBDC rate \\
+    $\bar{\chi}^m$ & $0.01$ & $1-\bar{R}^m/\bar{R}$ & CBDC spread \\
+    \bottomrule
+    \end{tabular}
+\end{threeparttable}

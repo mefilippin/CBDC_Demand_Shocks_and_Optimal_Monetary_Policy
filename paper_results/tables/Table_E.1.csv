@@ -1,0 +1,5 @@
+PaperRow,NonInterestBearingCEPercent,ResponsiveCEPercent
+MBANK_base,0.003125,0.003152
+MBANK_eps_1_20,0.003315,0.003737
+CBANK_base,0.000677,0.005076
+CBANK_eps_1_20,1.98e-10,1.82e-9

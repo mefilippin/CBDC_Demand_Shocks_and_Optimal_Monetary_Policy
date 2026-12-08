@@ -1,0 +1,1681 @@
+Scenario,Shock,Panel,Variable,Policy,Quarter,Value,Unit
+MBANK_eps_1_3,ee,1,y,constant_spread,1,0.00197861089909315,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,2,0.00161357661592258,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,3,0.0013551376834683,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,4,0.00114951738880715,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,5,0.000976473781434497,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,6,0.00082742272824442,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,7,0.000697945468229401,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,8,0.000585210317286414,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,9,0.000487074489598887,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,10,0.00040176150660123,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,11,0.000327736838467567,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,12,0.000263652746993789,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,13,0.000208318111438469,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,14,0.000160677995809918,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,15,0.000119797625575388,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,16,8.48488388691075e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,17,5.50982491339628e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,18,2.98967669990254e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,19,8.67027929931982e-06,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,20,-9.08865763289794e-06,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,21,-2.38282243976562e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,22,-3.59439427922871e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,23,-4.57845640216426e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,24,-5.36573171987558e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,25,-5.98325865562263e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,26,-6.45480783892052e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,27,-6.80125322227828e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,28,-7.04090251366582e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,29,-7.18979127306873e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,30,-7.26194459965558e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,31,-7.2696098824367e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,32,-7.22346373599443e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,33,-7.13279592199383e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,34,-7.00567273907739e-05,Percent
+MBANK_eps_1_3,ee,1,y,constant_spread,35,-6.84908210788016e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,1,0.00193373582304857,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,2,0.00154900617585818,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,3,0.00129454610024479,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,4,0.00109728472702723,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,5,0.000932246862297689,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,6,0.000789936230399145,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,7,0.000665943307186227,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,8,0.000557623396047498,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,9,0.000463025029079368,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,10,0.000380535585834142,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,11,0.000308756384638894,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,12,0.000246451987082735,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,13,0.000192524213745774,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,14,0.000145995017097104,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,15,0.000105993069958325,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,16,7.17423442544782e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,17,4.25520508818078e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,18,1.78076674538124e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,19,-3.03709833616421e-06,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,20,-2.0467517407491e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,21,-3.49143076157034e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,22,-4.67594372914144e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,23,-5.63413314329839e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,24,-6.39595410067664e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,25,-6.98789291976979e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,26,-7.43334239580219e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,27,-7.75293802271041e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,28,-7.96485918344404e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,29,-8.08509883817028e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,30,-8.12770493430937e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,31,-8.10499640549702e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,32,-8.02775637761763e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,33,-7.90540488609668e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,34,-7.74615323852316e-05,Percent
+MBANK_eps_1_3,ee,1,y,fixed_rate,35,-7.55714187729351e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,1,0.00195630908263177,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,2,0.00158097131173825,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,3,0.00132438400915168,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,4,0.00112299220983557,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,5,0.000954060623603201,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,6,0.000808490970844763,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,7,0.000681849781188542,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,8,0.000571395392020754,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,9,0.000475082499161868,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,10,0.000391219651007299,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,11,0.000318343291247067,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,12,0.000255164479965422,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,13,0.000200540774344527,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,14,0.000153457494329008,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,15,0.000113013065458671,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,16,7.84065898345055e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,17,4.89269453035635e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,18,2.3943100372744e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,19,2.89546884251409e-06,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,20,-1.47118198866437e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,21,-2.93178348307298e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,22,-4.13110278713687e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,23,-5.10347647892088e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,24,-5.87922706656525e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,25,-6.48510504801596e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,26,-6.94468395895606e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,27,-7.27871328701171e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,28,-7.5054336572986e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,29,-7.64085821859955e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,30,-7.69902376805606e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,31,-7.69221480095835e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,32,-7.63116329879019e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,33,-7.52522683771279e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,34,-7.38254728709937e-05,Percent
+MBANK_eps_1_3,ee,1,y,logit_spread,35,-7.21019215335656e-05,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,1,0.0163199968719037,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,2,0.0146158706983905,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,3,0.0131717389231224,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,4,0.0118919399082259,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,5,0.0107377036503094,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,6,0.00969013108237966,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,7,0.00873752593889848,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,8,0.0078710430643596,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,9,0.00708317748539837,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,10,0.00636722455601268,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,11,0.00571707278051944,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,12,0.0051271113451798,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,13,0.0045921779351865,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,14,0.00410752141766631,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,15,0.00366877069472454,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,16,0.00327190673362045,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,17,0.00291323672208299,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,18,0.0025893699555178,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,19,0.00229719528370714,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,20,0.00203386001833555,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,21,0.00179675022560756,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,22,0.00158347233579883,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,23,0.00139183600319622,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,24,0.00121983815150696,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,25,0.00106564813982852,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,26,0.000927593986250882,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,27,0.000804149587089281,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,28,0.000693922871840257,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,29,0.000595644835864491,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,30,0.000508159395088898,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,31,0.000430414009423495,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,32,0.000361451023842979,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,33,0.00030039967870357,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,34,0.000246468743360343,Percent
+MBANK_eps_1_3,ee,2,c,constant_spread,35,0.000198939729553473,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,1,0.0162491428629287,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,2,0.014509283334512,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,3,0.0130676436347649,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,4,0.0117983134322535,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,5,0.0106550063141043,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,6,0.00961721817800997,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,7,0.00867307407646463,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,8,0.00781384490567869,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,9,0.0070321769589317,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,10,0.00632150367895862,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,11,0.00567583473411126,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,12,0.00508966640877533,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,13,0.00455793185437328,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,14,0.00407596525767057,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,15,0.00363947163359436,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,16,0.00324449956014241,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,17,0.00288741595490507,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,18,0.00256488255835985,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,19,0.00227383396788158,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,20,0.00201145712344639,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,21,0.00177517216402,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,22,0.00156261458064736,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,23,0.00137161859472066,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,24,0.00120020169259248,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,25,0.00104655024953147,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,26,0.000909006178318278,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,27,0.000786054540377079,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,28,0.000676312059443821,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,29,0.000578516480655875,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,30,0.000491516720534263,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,31,0.00041426375595008,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,32,0.000345802202558531,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,33,0.000285262536365273,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,34,0.00023185391397801,Percent
+MBANK_eps_1_3,ee,2,c,fixed_rate,35,0.000184857550037251,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,1,0.0162847473057351,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,2,0.014561994922252,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,3,0.0131188600662214,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,4,0.0118443528590739,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,5,0.0106957470644654,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,6,0.00965324860962467,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,7,0.00870503890806128,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,8,0.00784232238972511,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,9,0.00705766980660335,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,10,0.00634444810873566,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,11,0.00569660936246495,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,12,0.00510859911795146,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,13,0.00457530530946046,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,14,0.00409202167787529,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,15,0.00365441712048722,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,16,0.0032585081035027,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,17,0.00290063315550714,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,18,0.00257742907694751,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,19,0.00228580870235621,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,20,0.00202294011644298,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,21,0.0017862272463641,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,22,0.00157329175885219,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,23,0.00138195619377357,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,24,0.00121022826687041,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,25,0.00105628627629884,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,26,0.000918465548924206,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,27,0.000795245864635347,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,28,0.000685239798655762,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,29,0.000587181924587882,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,30,0.000499918822986283,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,31,0.00042239984302511,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,32,0.000353668567090822,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,33,0.000292854930900709,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,34,0.000239167954105045,Percent
+MBANK_eps_1_3,ee,2,c,logit_spread,35,0.000191889038894082,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,1,0.002826586998709,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,2,0.00231273950056246,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,3,0.00195702828406585,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,4,0.00168100542767029,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,5,0.00145436871289173,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,6,0.00126371130746696,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,7,0.00110179462136312,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,8,0.000963835795559368,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,9,0.000846196363717733,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,10,0.000745896066863909,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,11,0.000660413057149193,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,12,0.000587585981592546,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,13,0.000525554463927168,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,14,0.000472715883528916,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,15,0.00042769052927702,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,16,0.000389292090720006,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,17,0.000356502154938658,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,18,0.000328447994284036,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,19,0.000304383170779146,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,20,0.000283670591464861,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,21,0.000265767710592734,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,22,0.000250213615426651,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,23,0.000236617766065143,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,24,0.000224650187052274,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,25,0.000214032932421262,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,26,0.000204532667393519,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,27,0.000195954228304208,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,28,0.000188135038759037,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,29,0.000180940274928888,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,30,0.000174258685276512,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,31,0.00016799898194766,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,32,0.000162086730666124,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,33,0.000156461675013171,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,34,0.000151075438947225,Percent
+MBANK_eps_1_3,ee,3,l,constant_spread,35,0.000145889558063077,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,1,0.00276247974722474,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,2,0.00222028683931218,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,3,0.00186989141931328,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,4,0.00160533342587867,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,5,0.00138959437900921,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,6,0.00120800129404548,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,7,0.00105335672459359,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,8,0.000921164903714308,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,9,0.000808074052404084,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,10,0.00071134616042974,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,11,0.000628657622560038,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,12,0.000558008714401445,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,13,0.000497670887547738,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,14,0.000446148930968694,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,15,0.000402150374175415,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,16,0.000364559418945687,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,17,0.00033241427987369,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,18,0.000304887350224756,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,19,0.000281267805364356,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,20,0.000260946340529744,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,21,0.00024340178784813,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,22,0.000228189389773117,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,23,0.000214930533184213,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,24,0.000203303770871873,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,25,0.000193036976910793,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,26,0.000183900500406341,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,27,0.000175701197433722,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,28,0.000168277234692483,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,29,0.000161493571286188,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,30,0.000155238035310165,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,31,0.000149417922203343,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,32,0.000143957049928812,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,33,0.000138793213939865,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,34,0.00013387599194793,Percent
+MBANK_eps_1_3,ee,3,l,fixed_rate,35,0.000129164853603737,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,1,0.00279472726090126,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,2,0.00226605374996567,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,3,0.00191279975937674,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,4,0.0016425745336449,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,5,0.00142153735075278,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,6,0.00123556591208855,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,7,0.0010774150331985,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,8,0.000942440747841651,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,9,0.000827150720756674,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,10,0.000728690325661667,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,11,0.000644641197343124,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,12,0.000572926528900044,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,13,0.000511754920256818,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,14,0.00045957992730152,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,15,0.000415067437485638,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,16,0.000377067969423662,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,17,0.000344592666200177,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,18,0.000316792334029687,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,19,0.000292939096979713,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,20,0.00027241033572093,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,21,0.000254674631498451,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,22,0.000239279474380717,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,23,0.000225840523347401,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,24,0.000214032231935022,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,25,0.000203579673905029,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,26,0.000194251423562328,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,27,0.000185853361719331,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,28,0.000178223293801775,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,29,0.000171226279779513,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,30,0.000164750587493591,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,31,0.000158704191507102,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,32,0.000153011748748235,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,33,0.000147611990622196,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,34,0.000142455478278406,Percent
+MBANK_eps_1_3,ee,3,l,logit_spread,35,0.000137502674629141,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,1,-0.000712137932548095,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,2,-0.00127661423627888,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,3,-0.00170317974233211,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,4,-0.00201034230482249,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,5,-0.00221739697739858,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,6,-0.00234199459068427,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,7,-0.00239956560651722,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,8,-0.00240334585177392,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,9,-0.00236457990972521,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,10,-0.00229276064484547,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,11,-0.00219585948319699,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,12,-0.00208053455846079,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,13,-0.00195231462368032,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,14,-0.00181576004375314,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,15,-0.00167460311234371,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,16,-0.0015318700412554,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,17,-0.0013899868204899,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,18,-0.00125087092918312,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,19,-0.00111601065718243,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,20,-0.000986533592287296,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,21,-0.000863265643014614,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,22,-0.000746781802788166,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,23,-0.000637449715683356,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,24,-0.000535466975124274,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,25,-0.000440892972828626,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,26,-0.000353676015559402,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,27,-0.000273676337954506,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,28,-0.000200685562095062,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,29,-0.000134443085513687,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,30,-7.46498184660864e-05,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,31,-2.0979638724207e-05,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,32,2.69111159123476e-05,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,33,6.93758372768204e-05,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,34,0.000106771275565308,Percent
+MBANK_eps_1_3,ee,4,I,constant_spread,35,0.000139452395558663,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,1,-0.000692614888380844,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,2,-0.00124175292102441,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,3,-0.00165736335193001,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,4,-0.00195756649410179,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,5,-0.00216096033232676,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,6,-0.00228444553057615,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,7,-0.00234277287056472,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,8,-0.0023486095940226,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,9,-0.00231274520917895,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,10,-0.00224431904548711,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,11,-0.00215103474908404,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,12,-0.00203935298340664,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,13,-0.00191466162974169,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,14,-0.00178142510101089,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,15,-0.0016433149121048,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,16,-0.00150332363213594,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,17,-0.00136386417409324,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,18,-0.0012268561758593,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,19,-0.00109380103279292,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,20,-0.00096584696353957,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,21,-0.000843845332182767,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,22,-0.000728399306661398,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,23,-0.00061990580797324,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,24,-0.000518591591882469,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,25,-0.00042454420546848,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,26,-0.000337738472847246,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,27,-0.000258059086038381,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,28,-0.000185319807617768,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,29,-0.000119279730615119,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,30,-5.9656987019844e-05,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,31,-6.14024796565816e-06,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,32,4.16016833805657e-05,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,33,8.39119229196466e-05,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,34,0.00012113897019322,Percent
+MBANK_eps_1_3,ee,4,I,fixed_rate,35,0.000153631385069062,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,1,-0.000702175096658377,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,2,-0.00125882226818912,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,3,-0.00167980491454244,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,4,-0.0019834409747038,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,5,-0.00218867116449487,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,6,-0.00231276048313839,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,7,-0.00237078772941256,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,8,-0.00237569362638947,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,9,-0.00233848622781528,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,10,-0.00226847458127995,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,11,-0.00217349093969092,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,12,-0.00206009090989825,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,13,-0.00193373022644427,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,14,-0.00179891965072333,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,15,-0.00165936019835496,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,16,-0.00151806093203515,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,17,-0.00137744139188827,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,18,-0.00123942052597131,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,19,-0.00110549377577871,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,20,-0.000976799781058356,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,21,-0.00085417799652737,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,22,-0.000738218360774594,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,23,-0.00062930402164026,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,24,-0.000527648002832522,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,25,-0.000433324589861687,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,26,-0.000346296119706361,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,27,-0.000266435775176652,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,28,-0.000193546911814802,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,29,-0.000127379379987945,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,30,-6.76432479014401e-05,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,31,-1.4020280280392e-05,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,32,3.38265165360371e-05,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,33,7.62450121094131e-05,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,34,0.000113587495118086,Percent
+MBANK_eps_1_3,ee,4,I,logit_spread,35,0.000146205436375289,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,1,0.483699915656688,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,2,0.435257797604689,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,3,0.391749473138802,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,4,0.35261190070233,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,5,0.317385668365007,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,6,0.285673299325611,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,7,0.257122377357809,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,8,0.231417409341371,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,9,0.208274907134708,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,10,0.187439781240403,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,11,0.168682373796466,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,12,0.15179588225953,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,13,0.136594071758104,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,14,0.122909225858284,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,15,0.110590304691288,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,16,0.0995012873305237,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,17,0.0895196792593037,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,18,0.0805351682390093,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,19,0.0724484137388553,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,20,0.0651699566279595,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,21,0.0586192371742729,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,22,0.0527237105895963,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,23,0.0474180504316206,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,24,0.0426434311370912,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,25,0.0383468818268525,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,26,0.0344807043045615,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,27,0.0310019488735822,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,28,0.0278719422296791,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,29,0.0250558622579136,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,30,0.0225223550749307,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,31,0.0202431901212885,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,32,0.0181929495245214,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,33,0.0163487483293072,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,34,0.0146899825289086,Percent
+MBANK_eps_1_3,ee,5,z,constant_spread,35,0.0131981021365489,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,1,0.479178750969022,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,2,0.42990473276093,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,3,0.386663242809618,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,4,0.348051443919003,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,5,0.313358177810338,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,6,0.282118094843669,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,7,0.25396733345372,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,8,0.228595350356023,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,9,0.205727551937015,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,10,0.185117921281262,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,11,0.166545004313738,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,12,0.149809126795559,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,13,0.134730149448457,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,14,0.121145526593931,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,15,0.108908580788658,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,16,0.0978869539804083,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,17,0.087961212125164,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,18,0.0790235864520195,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,19,0.070976837474944,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,20,0.0637332296100564,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,21,0.05721360557086,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,22,0.0513465508100455,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,23,0.0460676392386336,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,24,0.0413187523119999,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,25,0.0370474643444293,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,26,0.0332064876100095,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,27,0.0297531714149,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,28,0.0266490498925842,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,29,0.0238594337847704,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,30,0.0213530419312833,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,31,0.0191016686091304,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,32,0.017079883235853,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,33,0.0152647592916589,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,34,0.0136356296205627,Percent
+MBANK_eps_1_3,ee,5,z,fixed_rate,35,0.0121738655470617,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,1,0.481431086603251,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,2,0.432551524406707,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,3,0.389170679880452,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,4,0.350300058462653,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,5,0.315348071523716,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,6,0.283880010454757,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,7,0.255536428741562,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,8,0.230003944048208,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,9,0.20700353130484,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,10,0.186284781502864,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,11,0.167622310456532,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,12,0.150813042703056,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,13,0.13567393428436,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,14,0.122039975929374,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,15,0.10976241109125,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,16,0.0987071352124152,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,17,0.0887532542870212,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,18,0.0797917857093123,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,19,0.0717244869795439,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,20,0.0644627995573894,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,21,0.0579268965008123,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,22,0.0520448236783222,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,23,0.0467517253568435,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,24,0.041989145874985,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,25,0.0377043999275291,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,26,0.0338500047217396,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,27,0.0303831679285732,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,28,0.0272653259487677,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,29,0.0244617275524423,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,30,0.0219410584360406,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,31,0.0196751026783033,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,32,0.0176384374715506,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,33,0.0158081578605832,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,34,0.0141636285421742,Percent
+MBANK_eps_1_3,ee,5,z,logit_spread,35,0.0126862600678617,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,1,6.1056969814118,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,2,5.49505515678351,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,3,4.94556709639974,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,4,4.45104776163716,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,5,4.00597794320636,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,6,3.60540634668282,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,7,3.24488211997931,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,8,2.92040117770072,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,9,2.62836029865811,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,10,2.36551663361145,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,11,2.12895154093042,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,12,1.91603813268008,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,13,1.7244120971366,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,14,1.55194544869894,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,15,1.39672290524788,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,16,1.25702062783145,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,17,1.13128708571013,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,18,1.01812583404477,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,19,0.91628001296402,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,20,0.824618395930609,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,21,0.742122832546666,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,22,0.667876946424751,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,23,0.601055962683254,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,24,0.540917552163552,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,25,0.486793590750674,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,26,0.438082742336004,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,27,0.394243783101874,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,28,0.354789593035144,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,29,0.319281747982847,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,30,0.287325652227373,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,31,0.258566157558468,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,32,0.232683620217975,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,33,0.209390351953423,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,34,0.188427425790631,Percent
+MBANK_eps_1_3,ee,6,m,constant_spread,35,0.169561801072093,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,1,6.08750278865325,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,2,5.47358294003525,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,3,4.92517387355227,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,4,4.43276352227168,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,5,3.98983056433343,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,6,3.5911522328603,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,7,3.23223161501869,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,8,2.9090844264517,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,9,2.61814320308563,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,10,2.35620161838572,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,11,2.1203740673658,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,12,1.90806236218203,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,13,1.71692672135043,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,14,1.54485995439653,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,15,1.38996431079099,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,16,1.25053066045818,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,17,1.12501975254162,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,18,1.01204533902824,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,19,0.910358975737331,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,20,0.818836333310136,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,21,0.736464867950185,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,22,0.662332716750395,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,23,0.595618695927177,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,24,0.535583292391342,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,25,0.481560549980734,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,26,0.432950761486849,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,27,0.389213886440537,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,28,0.349863622573848,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,29,0.314462066038065,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,30,0.282614901908128,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,31,0.253967072311793,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,32,0.2281988747545,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,33,0.205022447921231,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,34,0.184178606480662,Percent
+MBANK_eps_1_3,ee,6,m,fixed_rate,35,0.165433990237892,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,1,6.09656575617236,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,2,5.48419972119682,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,3,4.93522774415881,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,4,4.44177927591518,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,5,3.99780898898359,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,6,3.59821671681093,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,7,3.23852335314974,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,8,2.91473325616723,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,9,2.62326114732435,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,10,2.36088301812183,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,11,2.12469743565965,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,12,1.91209251690574,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,13,1.72071679035154,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,14,1.54845315711219,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,15,1.39339551073391,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,16,1.25382770737386,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,17,1.12820463788373,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,18,1.01513518768346,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,19,0.913366894807166,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,20,0.821772136438199,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,21,0.739335691499743,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,22,0.665143542168434,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,23,0.598372790878457,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,24,0.538282581693426,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,25,0.484205925998677,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,26,0.435542342434755,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,27,0.391751229967587,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,28,0.352345901070364,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,29,0.316888209267087,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,30,0.284983711837287,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,31,0.256277314378356,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,32,0.230449349232258,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,33,0.207212044563033,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,34,0.186306345176531,Percent
+MBANK_eps_1_3,ee,6,m,logit_spread,35,0.167499050048962,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,1,-13.4794188645722,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,2,-12.1315491046013,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,3,-10.9183767388466,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,4,-9.82650169008452,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,5,-8.84381656334316,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,6,-7.95940870921173,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,7,-7.1634514303258,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,8,-6.44709901757387,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,9,-5.802389877089,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,10,-5.22215852456095,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,11,-4.69995610142474,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,12,-4.22997874543955,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,13,-3.80700309317107,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,14,-3.42632822257796,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,15,-3.08372339890134,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,16,-2.77538104590283,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,17,-2.49787442065072,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,18,-2.24811952168001,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,19,-2.02334080718826,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,20,-1.82104034220645,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,21,-1.63897003177669,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,22,-1.47510663146627,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,23,-1.32762925741866,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,24,-1.19489914592816,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,25,-1.07544143753188,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,26,-0.967928783118283,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,27,-0.871166589806992,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,28,-0.784079742582825,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,29,-0.705700654073349,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,30,-0.635158509623206,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,31,-0.571669588107025,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,32,-0.514528550880973,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,33,-0.46310060203563,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,34,-0.416814432799524,Percent
+MBANK_eps_1_3,ee,7,n,constant_spread,35,-0.375155871659042,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,1,-13.4727770299478,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,2,-12.123742093952,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,3,-10.9109659607534,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,4,-9.81985771031307,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,5,-8.83794907640892,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,6,-7.95422905869328,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,7,-7.15885414426331,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,8,-6.44298579906186,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,9,-5.79867546597651,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,10,-5.2187709990767,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,11,-4.69683561017121,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,12,-4.22707592045635,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,13,-3.80427752140749,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,14,-3.42374707635209,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,15,-3.08126023973832,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,16,-2.7730147906835,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,17,-2.49558845273858,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,18,-2.24590092936251,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,19,-2.02117973314157,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,20,-1.81892942944094,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,21,-1.63690395323428,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,22,-1.47308169200861,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,23,-1.32564305834477,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,24,-1.19295030339987,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,25,-1.07352934737855,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,26,-0.966053425455101,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,27,-0.869328367748072,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,28,-0.782279350074785,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,29,-0.703938968527986,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,30,-0.633436505602105,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,31,-0.569988268812426,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,32,-0.512888894647996,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,33,-0.461503521405652,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,34,-0.415260744090532,Percent
+MBANK_eps_1_3,ee,7,n,fixed_rate,35,-0.373646273242901,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,1,-13.4760850631397,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,2,-12.1276021994633,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,3,-10.9146196192301,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,4,-9.82313395600707,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,5,-8.84084836791345,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,6,-7.95679629141863,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,7,-7.16114073175013,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,8,-6.44503903924923,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,9,-5.80053616203926,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,10,-5.22047349610208,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,11,-4.69840846969558,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,12,-4.22854270099217,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,13,-3.80565751357356,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,14,-3.42505595622588,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,15,-3.08251063794848,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,16,-2.77421678404076,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,17,-2.49674998710979,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,18,-2.24702818226827,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,19,-2.02227742378193,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,20,-1.82000108299372,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,21,-1.63795212545821,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,22,-1.47410815944936,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,23,-1.32664897878987,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,24,-1.19393635065033,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,25,-1.0744958238949,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,26,-0.967000355986018,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,27,-0.87025557665283,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,28,-0.783186524701952,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,29,-0.704825710705899,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,30,-0.634302373026241,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,31,-0.570832807878384,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,32,-0.513711666070422,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,33,-0.462304119781656,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,34,-0.416038812406347,Percent
+MBANK_eps_1_3,ee,7,n,logit_spread,35,-0.374401513182989,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,1,-13.4794188645722,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,2,-12.1315491046013,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,3,-10.9183767388466,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,4,-9.82650169008452,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,5,-8.84381656334315,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,6,-7.95940870921172,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,7,-7.1634514303258,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,8,-6.44709901757387,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,9,-5.802389877089,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,10,-5.22215852456095,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,11,-4.69995610142473,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,12,-4.22997874543955,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,13,-3.80700309317106,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,14,-3.42632822257797,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,15,-3.08372339890135,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,16,-2.77538104590283,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,17,-2.49787442065072,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,18,-2.24811952168002,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,19,-2.02334080718827,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,20,-1.82104034220645,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,21,-1.63897003177669,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,22,-1.47510663146628,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,23,-1.32762925741867,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,24,-1.19489914592817,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,25,-1.07544143753188,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,26,-0.96792878311829,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,27,-0.871166589806991,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,28,-0.78407974258282,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,29,-0.70570065407335,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,30,-0.635158509623199,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,31,-0.571669588107026,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,32,-0.514528550880962,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,33,-0.463100602035639,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,34,-0.416814432799521,Percent
+MBANK_eps_1_3,ee,8,r,constant_spread,35,-0.375155871659051,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,1,-13.4727770299478,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,2,-12.123742093952,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,3,-10.9109659607534,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,4,-9.81985771031306,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,5,-8.83794907640892,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,6,-7.95422905869326,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,7,-7.15885414426331,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,8,-6.44298579906184,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,9,-5.79867546597651,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,10,-5.21877099907669,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,11,-4.6968356101712,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,12,-4.22707592045636,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,13,-3.80427752140749,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,14,-3.42374707635209,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,15,-3.08126023973832,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,16,-2.7730147906835,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,17,-2.49558845273859,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,18,-2.24590092936251,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,19,-2.02117973314157,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,20,-1.81892942944093,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,21,-1.63690395323429,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,22,-1.47308169200861,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,23,-1.32564305834476,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,24,-1.19295030339988,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,25,-1.07352934737855,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,26,-0.966053425455103,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,27,-0.869328367748086,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,28,-0.782279350074771,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,29,-0.703938968527997,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,30,-0.633436505602114,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,31,-0.569988268812433,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,32,-0.512888894648003,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,33,-0.461503521405636,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,34,-0.415260744090524,Percent
+MBANK_eps_1_3,ee,8,r,fixed_rate,35,-0.373646273242901,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,1,-13.4760850631397,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,2,-12.1276021994633,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,3,-10.9146196192301,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,4,-9.82313395600707,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,5,-8.84084836791345,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,6,-7.95679629141864,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,7,-7.16114073175013,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,8,-6.44503903924924,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,9,-5.80053616203925,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,10,-5.22047349610208,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,11,-4.69840846969557,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,12,-4.22854270099216,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,13,-3.80565751357356,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,14,-3.42505595622589,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,15,-3.08251063794847,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,16,-2.77421678404076,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,17,-2.4967499871098,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,18,-2.24702818226826,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,19,-2.02227742378194,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,20,-1.82000108299373,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,21,-1.63795212545821,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,22,-1.47410815944934,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,23,-1.32664897878987,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,24,-1.19393635065032,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,25,-1.07449582389491,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,26,-0.967000355986018,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,27,-0.870255576652814,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,28,-0.783186524701938,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,29,-0.704825710705897,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,30,-0.634302373026253,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,31,-0.570832807878388,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,32,-0.513711666070422,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,33,-0.462304119781662,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,34,-0.416038812406342,Percent
+MBANK_eps_1_3,ee,8,r,logit_spread,35,-0.374401513182986,Percent
+MBANK_eps_1_3,ee,9,pi,constant_spread,1,0.0072643951787299,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,2,0.00193405767845434,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,3,0.000275021088125271,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,4,-6.82014944519693e-05,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,5,8.05963917827057e-05,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,6,0.00042422659385366,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,7,0.000848365930838924,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,8,0.00130371488493708,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,9,0.00176535620344254,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,10,0.00221852987314364,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,11,0.00265347664507587,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,12,0.00306342029299245,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,13,0.00344365827631421,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,14,0.00379106280146146,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,15,0.00410374970671867,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,16,0.00438082869758105,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,17,0.00462220216990161,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,18,0.00482839861426498,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,19,0.00500043338735878,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,20,0.00513969221405119,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,21,0.00524783395627892,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,22,0.00532670988429018,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,23,0.00537829700109071,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,24,0.00540464342391189,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,25,0.00540782403746221,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,26,0.00538990486464996,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,27,0.00535291485581624,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,28,0.00529882390187808,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,29,0.00522952614101513,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,30,0.00514682763963492,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,31,0.00505243774595598,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,32,0.00494796348782245,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,33,0.00483490643521378,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,34,0.00471466162332845,Basis points
+MBANK_eps_1_3,ee,9,pi,constant_spread,35,0.00458851807216831,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,1,0.00759915997017302,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,2,0.0020098773600985,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,3,0.000433744165029282,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,4,0.000189966218311355,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,5,0.000407290159376572,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,6,0.00079341682557299,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,7,0.00124311110072384,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,8,0.00171312055874395,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,9,0.00218200993273854,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,10,0.00263705425718186,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,11,0.00306978326092278,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,12,0.00347431691194444,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,13,0.00384662339314445,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,14,0.00418410071256758,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,15,0.00448528765684131,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,16,0.00474963884222745,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,17,0.00497734010895812,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,18,0.00516915410031515,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,19,0.00532629041316568,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,20,0.0054502965673997,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,21,0.00554296677668376,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,22,0.00560626603585135,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,23,0.00564226734445228,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,24,0.0056531002123883,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,25,0.00564090882448909,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,26,0.00560781841851821,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,27,0.00555590867090672,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,28,0.00548719300219602,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,29,0.00540360288736608,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,30,0.00530697636502708,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,31,0.00519905003493193,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,32,0.00508145398203652,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,33,0.00495570906977605,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,34,0.00482322621175868,Basis points
+MBANK_eps_1_3,ee,9,pi,fixed_rate,35,0.00468530719555105,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,1,0.00742456422786475,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,2,0.00195793043333836,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,3,0.000339963788231756,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,4,4.84787188170799e-05,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,5,0.000233811914274185,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,6,0.00060061021489588,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,7,0.00103905487547351,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,8,0.00150296133538674,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,9,0.00196924160755785,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,10,0.00242421468898968,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,11,0.00285880538575256,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,12,0.00326671117045763,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,13,0.003643582102697,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,14,0.00398656545996801,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,15,0.0042939974598255,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,16,0.00456516694447018,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,17,0.00480012311232514,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,18,0.00499951541721444,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,19,0.00516445932685627,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,20,0.00529642376845274,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,21,0.00539713707503608,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,22,0.0054685087835793,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,23,0.00551256502001607,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,24,0.00553139552383897,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,25,0.00552711061141409,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,26,0.00550180660807698,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,27,0.00545753845226926,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,28,0.0053962984036815,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,29,0.00531999986064235,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,30,0.00523046546074823,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,31,0.00512941878083595,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,32,0.00501847898348728,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,33,0.00489915791934692,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,34,0.00477285920785775,Basis points
+MBANK_eps_1_3,ee,9,pi,logit_spread,35,0.00464087891671738,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,1,-1.42428451279949,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,2,-1.28185606151954,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,3,-1.15367045536759,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,4,-1.03830340983083,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,5,-0.934473068847745,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,6,-0.841025761962972,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,7,-0.756923185766673,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,8,-0.681230867190007,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,9,-0.613107780471009,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,10,-0.551797002423908,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,11,-0.49661730218151,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,12,-0.446955571963359,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,13,-0.402260014767024,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,14,-0.362034013290328,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,15,-0.32583061196129,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,16,-0.293247550765159,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,17,-0.263922795688647,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,18,-0.237530516119782,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,19,-0.2137774645078,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,20,-0.192399718057026,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,21,-0.173159746251319,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,22,-0.155843771626188,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,23,-0.140259394463566,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,24,-0.126233455017217,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,25,-0.113610109515492,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,26,-0.102249098563939,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,27,-0.0920241887075474,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,28,-0.0828217698367953,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,29,-0.0745395928531106,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,30,-0.0670856335677986,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,31,-0.0603770702110179,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,32,-0.0543393631899196,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,33,-0.0489054268709276,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,34,-0.0440148841838323,Basis points
+MBANK_eps_1_3,ee,10,xz,constant_spread,35,-0.0396133957654508,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,1,-1.41072272222602,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,2,-1.26586804765543,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,3,-1.13848799353278,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,4,-1.0246912776609,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,5,-0.922451782392249,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,6,-0.830413894050714,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,7,-0.74750497543419,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,8,-0.672805283853635,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,9,-0.605500437592605,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,10,-0.544860740266991,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,11,-0.490229591838089,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,12,-0.441015280813776,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,13,-0.396684294862457,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,14,-0.356755513940361,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,15,-0.320795044501665,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,16,-0.288411582668353,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,17,-0.259252238832613,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,18,-0.232998773476659,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,19,-0.209364202322466,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,20,-0.188089734115644,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,21,-0.16894200829282,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,22,-0.151710603104429,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,23,-0.13620578768643,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,24,-0.122256494185166,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,25,-0.109708488386304,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,26,-0.0984227194125026,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,27,-0.0882738309598233,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,28,-0.0791488182610121,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,29,-0.0709458165131047,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,30,-0.0635730079039023,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,31,-0.056947635632262,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,32,-0.050995114453398,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,33,-0.0456482283054966,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,34,-0.0408464064985403,Basis points
+MBANK_eps_1_3,ee,10,xz,fixed_rate,35,-0.0365350707800822,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,1,-1.41747794592752,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,2,-1.27377319698494,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,3,-1.14597303273976,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,4,-1.03140336241482,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,5,-0.928391593382682,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,6,-0.835673323121601,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,7,-0.752189197017082,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,8,-0.677011023257727,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,9,-0.609311145996043,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,10,-0.548346687096876,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,11,-0.493449245513424,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,12,-0.444016899536293,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,13,-0.399507422962622,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,14,-0.359432311498476,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,15,-0.323351445842435,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,16,-0.290868297706647,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,17,-0.261625614936117,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,18,-0.235301534997866,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,19,-0.211606083369209,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,20,-0.19027801839315,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,21,-0.171081988214672,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,22,-0.15380596889371,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,23,-0.138258955875237,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,24,-0.124268883757283,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,25,-0.111680751780007,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,26,-0.100354934693056,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,27,-0.0901656606709916,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,28,-0.0809996397596775,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,29,-0.072754827970126,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,30,-0.0653393136081787,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,31,-0.0586703137548349,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,32,-0.0526732700068758,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,33,-0.0472810336644199,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,34,-0.0424331315222997,Basis points
+MBANK_eps_1_3,ee,10,xz,logit_spread,35,-0.0380751042962976,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,1,4.98248608957773,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,2,4.48423748061992,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,3,4.03581373255794,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,4,3.63223235930214,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,5,3.26900912337193,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,6,2.94210821103473,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,7,2.64789738993125,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,8,2.38310765093813,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,9,2.14479688584431,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,10,1.93031719725989,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,11,1.73728547753389,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,12,1.5635569297805,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,13,1.40720123680245,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,14,1.26648111312222,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,15,1.13983300180998,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,16,1.02584970162899,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,17,0.923264731466089,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,18,0.830938258319473,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,19,0.747844432487533,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,20,0.673059989238778,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,21,0.605753990314904,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,22,0.545178591283401,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,23,0.49066073215507,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,24,0.441594658939556,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,25,0.397435193045612,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,26,0.357691673741039,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,27,0.32192250636694,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,28,0.289730255730244,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,29,0.260757230157224,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,30,0.234681507141499,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,31,0.211213356427348,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,32,0.19009202078462,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,33,0.171082818706154,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,34,0.153974536835529,Basis points
+MBANK_eps_1_3,ee,11,xn,constant_spread,35,0.13857708315199,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,1,4.99740181131924,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,2,4.50182164583063,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,3,4.05251192405798,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,4,3.64720344845557,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,5,3.28223054592481,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,6,2.9537795068035,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,7,2.65825586021302,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,8,2.39237439605373,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,9,2.15316370208087,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,10,1.93794593593553,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,11,1.74431090013808,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,12,1.57009026543194,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,13,1.41333360451266,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,14,1.27228658748715,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,15,1.14537129136193,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,16,1.03116846496575,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,17,0.928401569855186,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,18,0.835922424083056,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,19,0.752698289385872,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,20,0.677800257187309,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,21,0.6103928029722,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,22,0.549724391577817,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,23,0.495119027717882,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,24,0.445968656666955,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,25,0.401726329587546,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,26,0.361900056578945,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,27,0.326047278261417,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,28,0.293769893665793,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,29,0.26470978845684,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,30,0.238544813148268,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,31,0.214985166029514,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,32,0.193770140080006,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,33,0.174665197242071,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,34,0.157459337108926,Basis points
+MBANK_eps_1_3,ee,11,xn,fixed_rate,35,0.141962730398418,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,1,4.9899721849371,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,2,4.49312729185978,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,3,4.04427962158796,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,4,3.63982126776545,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,5,3.27569773836885,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,6,2.94799500658463,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,7,2.65310399288933,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,8,2.3877487798175,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,9,2.14897255446832,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,10,1.93411197222413,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,11,1.74076981475816,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,12,1.56678898236047,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,13,1.41022863154065,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,14,1.26934255385685,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,15,1.14255967361485,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,16,1.02846648562823,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,17,0.925791249532359,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,18,0.833389768096268,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,19,0.750232591829967,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,20,0.675393507193808,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,21,0.608039179763389,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,22,0.547419836519972,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,23,0.49286088302623,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,24,0.443755361694553,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,25,0.399557166760392,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,26,0.359774940038218,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,27,0.323966579153061,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,28,0.291734296793984,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,29,0.262720175700764,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,30,0.236602169641654,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,31,0.213090505631446,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,32,0.191924447128251,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,33,0.172869381987444,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,34,0.15571420258511,Basis points
+MBANK_eps_1_3,ee,11,xn,logit_spread,35,0.140268948793688,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,1,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,2,2.60208521396521e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,3,2.42861286636753e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,4,2.25514051876985e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,5,1.90819582357449e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,6,1.73472347597681e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,7,1.56125112837913e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,8,1.38777878078145e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,9,1.21430643318376e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,10,1.21430643318376e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,11,1.04083408558608e-13,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,12,8.67361737988404e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,13,8.67361737988404e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,14,6.93889390390723e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,15,6.93889390390723e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,16,6.93889390390723e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,17,5.20417042793042e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,18,5.20417042793042e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,19,5.20417042793042e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,20,3.46944695195361e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,21,3.46944695195361e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,22,3.46944695195361e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,23,3.46944695195361e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,24,3.46944695195361e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,25,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,26,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,27,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,28,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,29,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,30,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,31,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,32,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,33,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,34,1.73472347597681e-14,Basis points
+MBANK_eps_1_3,ee,12,xm,constant_spread,35,0,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,1,0.0247863609267873,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,2,0.0292206755436383,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,3,0.0277483992070122,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,4,0.0248783683186142,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,5,0.0219708410387209,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,6,0.0193949011935771,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,7,0.0172132993295215,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,8,0.0153991133001671,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,9,0.0139036468124396,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,10,0.0126771384923417,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,11,0.0116745715257952,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,12,0.0108568407428296,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,13,0.0101905279566682,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,14,0.00964730942651024,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,15,0.00920331219164683,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,16,0.00883851214399448,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,17,0.00853619640677622,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,18,0.00828249103029463,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,19,0.00806594887287765,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,20,0.00787719121460653,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,21,0.00770859679389072,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,22,0.00755403250009626,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,23,0.00740862057181657,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,24,0.00726853773775141,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,25,0.00713084227216623,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,26,0.00699332541499384,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,27,0.00685438403107488,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,28,0.00671291175974656,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,29,0.00656820623876064,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,30,0.00641989028177942,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,31,0.00626784514796974,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,32,0.00611215427366238,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,33,0.00595305603751442,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,34,0.00579090431095455,Basis points
+MBANK_eps_1_3,ee,12,xm,fixed_rate,35,0.00562613570264867,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,1,0.0124400994283916,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,2,0.0147727393806814,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,3,0.014068282091946,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,4,0.0126109502088939,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,5,0.0111148778642566,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,6,0.00978244577972895,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,7,0.00865212842916102,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,8,0.00771244580085456,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,9,0.00693896221842794,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,10,0.00630600808527657,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,11,0.0057901348340765,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,12,0.00537089811470867,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,13,0.00503080574637896,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,14,0.0047550298972257,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,15,0.00453107617955431,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,16,0.00434846893743179,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,17,0.00419846855309602,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,18,0.00407382272181803,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,19,0.00396854945660871,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,20,0.0038777485437437,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,21,0.00379743812855063,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,22,0.00372441336203913,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,23,0.00365612435862875,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,24,0.00359057102756674,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,25,0.00352621262874817,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,26,0.00346189016148246,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,27,0.00339675992319655,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,28,0.00333023677826991,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,29,0.00326194585585637,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,30,0.00319168155401423,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,31,0.00311937286659111,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,32,0.00304505417252771,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,33,0.00296884073568149,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,34,0.00289090825826566,Basis points
+MBANK_eps_1_3,ee,12,xm,logit_spread,35,0.00281147591525352,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,1,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,2,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,3,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,4,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,5,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,6,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,7,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,8,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,9,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,10,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,11,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,12,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,13,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,14,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,15,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,16,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,17,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,18,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,19,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,20,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,21,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,22,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,23,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,24,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,25,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,26,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,27,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,28,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,29,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,30,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,31,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,32,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,33,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,34,0,Basis points
+MBANK_eps_1_3,ee,13,xr,constant_spread,35,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,1,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,2,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,3,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,4,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,5,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,6,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,7,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,8,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,9,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,10,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,11,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,12,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,13,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,14,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,15,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,16,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,17,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,18,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,19,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,20,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,21,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,22,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,23,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,24,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,25,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,26,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,27,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,28,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,29,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,30,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,31,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,32,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,33,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,34,0,Basis points
+MBANK_eps_1_3,ee,13,xr,fixed_rate,35,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,1,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,2,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,3,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,4,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,5,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,6,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,7,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,8,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,9,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,10,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,11,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,12,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,13,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,14,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,15,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,16,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,17,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,18,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,19,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,20,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,21,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,22,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,23,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,24,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,25,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,26,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,27,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,28,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,29,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,30,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,31,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,32,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,33,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,34,0,Basis points
+MBANK_eps_1_3,ee,13,xr,logit_spread,35,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,1,0.0252344053741638,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,2,0.0302035121069189,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,3,0.0288593987063379,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,4,0.0258737221225935,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,5,0.0227620461701328,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,6,0.0199734203154556,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,7,0.0176024392883889,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,8,0.0156311089805072,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,9,0.0140103165402472,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,10,0.0126866707406137,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,11,0.0116108112391267,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,12,0.0107394983106524,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,13,0.0100356739785035,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,14,0.00946791404832226,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,15,0.00900974556072853,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,16,0.00863898269365393,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,17,0.00833712546555176,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,18,0.00808882936409461,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,19,0.00788144251639977,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,20,0.00770460384158511,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,21,0.00754989514462068,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,22,0.00741054055897195,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,23,0.00728114738945962,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,24,0.00715748309065845,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,25,0.0070362837067961,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,26,0.00691508971861765,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,27,0.00679210567788857,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,28,0.00666608051425044,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,29,0.00653620573665137,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,30,0.00640202913793075,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,31,0.00626338189091413,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,32,0.00612031718638661,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,33,0.0059730588275464,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,34,0.00582195835763244,Basis points
+MBANK_eps_1_3,ee,14,Rm,constant_spread,35,0.00566745952168546,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,1,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,2,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,3,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,4,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,5,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,6,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,7,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,8,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,9,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,10,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,11,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,12,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,13,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,14,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,15,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,16,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,17,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,18,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,19,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,20,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,21,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,22,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,23,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,24,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,25,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,26,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,27,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,28,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,29,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,30,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,31,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,32,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,33,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,34,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,fixed_rate,35,0,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,1,0.012565756999372,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,2,0.0149219589706817,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,3,0.0142103859501752,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,4,0.0127383335435383,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,5,0.0112271493568628,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,6,0.00988125836265397,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,7,0.00873952366475805,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,8,0.00779034929454525,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,9,0.0070090527448663,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,10,0.00636970513667734,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,11,0.00584862104524575,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,12,0.00542514961177076,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,13,0.00508162196544149,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,14,0.00480306050265611,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,15,0.00457684462551455,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,16,0.0043923928649825,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,17,0.00424087732708855,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,18,0.00411497244723336,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,19,0.00400863581440092,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,20,0.00391691772128056,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,21,0.00383579608964624,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,22,0.00376203369789607,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,23,0.00369305490854899,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,24,0.00362683942212172,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,25,0.00356183093908058,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,26,0.00349685874923011,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,27,0.0034310706298335,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,28,0.00336387553367956,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,29,0.00329489480366263,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,30,0.00322392076146372,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,31,0.00315088168445499,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,32,0.00307581229597176,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,33,0.00299882902510262,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,34,0.0029201093521003,Basis points
+MBANK_eps_1_3,ee,14,Rm,logit_spread,35,0.00283987466209723,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,1,0.0254892983586608,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,2,0.0305085980878417,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,3,0.0291509077832153,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,4,0.0261350728503196,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,5,0.0229919658290001,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,6,0.0201751720352306,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,7,0.0177802417056228,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,8,0.0157889989704785,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,9,0.0141518348883984,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,10,0.0128148189304511,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,11,0.0117280921618779,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,12,0.0108479780913662,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,13,0.0101370444216542,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,14,0.009563549543401,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,15,0.00910075309112912,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,16,0.00872624514425269,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,17,0.00842133885514684,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,18,0.00817053471102724,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,19,0.00796105304790018,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,20,0.00778242812415897,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,21,0.00762615671279221,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,22,0.00748539450423635,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,23,0.00735469433355007,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,24,0.00722978090061943,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,25,0.00710735728048917,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,26,0.00698493910933351,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,27,0.00686071280675549,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,28,0.00673341466139732,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,29,0.00660222801540655,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,30,0.00646669609860595,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,31,0.00632664837407759,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,32,0.00618213857217498,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,33,0.00603339275428993,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,34,0.00588076601637511,Basis points
+MBANK_eps_1_3,ee,15,R,constant_spread,35,0.00572470658877222,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,1,0.0252896244523626,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,2,0.0298139736187863,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,3,0.0283118041077834,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,4,0.025383499968612,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,5,0.0224169381080053,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,6,0.0197886962483018,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,7,0.0175627990306459,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,8,0.0157117776766746,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,9,0.0141859471614048,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,10,0.0129345357535726,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,11,0.0119116126162666,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,12,0.0110772785877344,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,13,0.0103974369514148,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,14,0.00984318888619384,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,15,0.00939017670731346,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,16,0.00901796974206448,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,17,0.00870951577081058,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,18,0.00845065914800713,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,19,0.00822972030745106,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,20,0.00803713010366636,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,21,0.0078651125323681,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,22,0.00770740995914565,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,23,0.00755904557836473,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,24,0.0074161184948629,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,25,0.00727562725399977,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,26,0.00713531824736435,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,27,0.00699355579225625,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,28,0.00684921106053338,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,29,0.00670156742987871,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,30,0.00655024005924432,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,31,0.00639510779221197,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,32,0.00623625576290365,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,33,0.00607392718787736,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,34,0.00590848312498338,Basis points
+MBANK_eps_1_3,ee,15,R,fixed_rate,35,0.00574036904676944,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,1,0.0253853676723814,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,2,0.0301453716566868,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,3,0.0287078504057625,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,4,0.0257340071607715,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,5,0.0226811098125168,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,6,0.0199621381069548,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,7,0.0176556033659736,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,8,0.0157380793819328,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,9,0.0141597025171691,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,10,0.0128680911859469,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,11,0.0118153960504408,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,12,0.0109598982045434,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,13,0.0102659029610486,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,14,0.00970315253034926,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,15,0.00924615075836854,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,16,0.00887352094247618,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,17,0.00856742894184137,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,18,0.00831307565007933,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,19,0.00809825417169563,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,20,0.00791296509206063,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,21,0.00774908300860133,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,22,0.00760006807931646,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,23,0.00746071698420891,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,24,0.00732694832583647,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,25,0.00719561805695434,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,26,0.00706436110942121,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,27,0.00693145581820431,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,28,0.00679570814954289,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,29,0.00665635313978896,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,30,0.00651297123566152,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,31,0.00636541754195363,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,32,0.00621376221365821,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,33,0.00605824045596393,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,34,0.00589921081095568,Basis points
+MBANK_eps_1_3,ee,15,R,logit_spread,35,0.0057371205297585,Basis points
+MBANK_eps_1_3,ee,16,eps,constant_spread,1,10,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,2,8.99999999999999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,3,8.09999999999999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,4,7.29,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,5,6.56099999999998,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,6,5.90489999999999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,7,5.31440999999999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,8,4.78296899999998,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,9,4.30467209999999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,10,3.87420488999998,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,11,3.48678440099998,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,12,3.13810596089998,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,13,2.82429536480999,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,14,2.54186582832898,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,15,2.28767924549608,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,16,2.05891132094648,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,17,1.85302018885182,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,18,1.66771816996664,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,19,1.50094635296997,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,20,1.35085171767297,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,21,1.21576654590568,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,22,1.09418989131511,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,23,0.984770902183607,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,24,0.886293811965233,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,25,0.797664430768713,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,26,0.71789798769184,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,27,0.646108188922656,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,28,0.581497370030387,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,29,0.52334763302736,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,30,0.471012869724624,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,31,0.423911582752157,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,32,0.381520424476944,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,33,0.343368382029247,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,34,0.309031543826327,Percent
+MBANK_eps_1_3,ee,16,eps,constant_spread,35,0.278128389443683,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,1,10,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,2,8.99999999999999,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,3,8.10000000000001,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,4,7.29,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,5,6.561,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,6,5.9049,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,7,5.31441000000001,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,8,4.78296900000001,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,9,4.30467210000001,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,10,3.87420489,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,11,3.48678440099999,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,12,3.1381059609,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,13,2.82429536481001,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,14,2.54186582832899,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,15,2.28767924549609,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,16,2.05891132094648,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,17,1.85302018885184,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,18,1.66771816996666,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,19,1.50094635296999,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,20,1.35085171767299,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,21,1.2157665459057,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,22,1.09418989131513,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,23,0.984770902183607,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,24,0.88629381196525,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,25,0.79766443076873,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,26,0.717897987691857,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,27,0.646108188922673,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,28,0.581497370030404,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,29,0.52334763302736,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,30,0.471012869724624,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,31,0.423911582752157,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,32,0.381520424476944,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,33,0.343368382029247,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,34,0.309031543826327,Percent
+MBANK_eps_1_3,ee,16,eps,fixed_rate,35,0.278128389443699,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,1,10,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,2,9.00000000000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,3,8.10000000000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,4,7.29000000000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,5,6.561,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,6,5.9049,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,7,5.31441000000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,8,4.78296900000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,9,4.30467210000001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,10,3.87420489000002,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,11,3.48678440100001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,12,3.13810596090001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,13,2.82429536481001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,14,2.54186582832901,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,15,2.28767924549611,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,16,2.0589113209465,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,17,1.85302018885186,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,18,1.66771816996666,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,19,1.50094635297001,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,20,1.35085171767301,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,21,1.2157665459057,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,22,1.09418989131513,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,23,0.984770902183624,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,24,0.88629381196525,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,25,0.79766443076873,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,26,0.717897987691857,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,27,0.646108188922673,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,28,0.581497370030404,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,29,0.52334763302736,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,30,0.471012869724624,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,31,0.423911582752173,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,32,0.381520424476944,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,33,0.343368382029247,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,34,0.309031543826327,Percent
+MBANK_eps_1_3,ee,16,eps,logit_spread,35,0.278128389443699,Percent

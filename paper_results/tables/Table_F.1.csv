@@ -1,0 +1,73 @@
+Scenario,Policy,Shock,CEPercent
+MBANK_base,fixed_rate,All,0.003125
+MBANK_base,fixed_rate,CBDC benefit,0.000723
+MBANK_base,fixed_rate,Inverse substitutability,1.1e-05
+MBANK_base,fixed_rate,Productivity,0.00213
+MBANK_base,fixed_rate,Cost-push,5.4e-05
+MBANK_base,fixed_rate,Government spending,0.000208
+MBANK_base,logit_spread,All,0.003152
+MBANK_base,logit_spread,CBDC benefit,0.001451
+MBANK_base,logit_spread,Inverse substitutability,5.3e-05
+MBANK_base,logit_spread,Productivity,0.000157
+MBANK_base,logit_spread,Cost-push,0.003157
+MBANK_base,logit_spread,Government spending,-0.001666
+MBANK_lowl,fixed_rate,All,0.003207
+MBANK_lowl,fixed_rate,CBDC benefit,0.000965
+MBANK_lowl,fixed_rate,Inverse substitutability,1.5e-05
+MBANK_lowl,fixed_rate,Productivity,0.002025
+MBANK_lowl,fixed_rate,Cost-push,7e-06
+MBANK_lowl,fixed_rate,Government spending,0.000195
+MBANK_lowl,logit_spread,All,0.003602
+MBANK_lowl,logit_spread,CBDC benefit,0.001864
+MBANK_lowl,logit_spread,Inverse substitutability,6.6e-05
+MBANK_lowl,logit_spread,Productivity,0.000123
+MBANK_lowl,logit_spread,Cost-push,0.00343
+MBANK_lowl,logit_spread,Government spending,-0.001882
+MBANK_highl,fixed_rate,All,0.003371
+MBANK_highl,fixed_rate,CBDC benefit,0.000529
+MBANK_highl,fixed_rate,Inverse substitutability,7e-06
+MBANK_highl,fixed_rate,Productivity,0.002459
+MBANK_highl,fixed_rate,Cost-push,0.000133
+MBANK_highl,fixed_rate,Government spending,0.000243
+MBANK_highl,logit_spread,All,0.002929
+MBANK_highl,logit_spread,CBDC benefit,0.001169
+MBANK_highl,logit_spread,Inverse substitutability,4.5e-05
+MBANK_highl,logit_spread,Productivity,0.000197
+MBANK_highl,logit_spread,Cost-push,0.003099
+MBANK_highl,logit_spread,Government spending,-0.00158
+CBANK_base,fixed_rate,All,0.000677
+CBANK_base,fixed_rate,CBDC benefit,0
+CBANK_base,fixed_rate,Inverse substitutability,0
+CBANK_base,fixed_rate,Productivity,0.000521
+CBANK_base,fixed_rate,Cost-push,0.000101
+CBANK_base,fixed_rate,Government spending,5.5e-05
+CBANK_base,logit_spread,All,0.005076
+CBANK_base,logit_spread,CBDC benefit,1e-06
+CBANK_base,logit_spread,Inverse substitutability,1e-06
+CBANK_base,logit_spread,Productivity,0.003921
+CBANK_base,logit_spread,Cost-push,0.001034
+CBANK_base,logit_spread,Government spending,0.00012
+CBANK_lowl,fixed_rate,All,0.00035
+CBANK_lowl,fixed_rate,CBDC benefit,0
+CBANK_lowl,fixed_rate,Inverse substitutability,0
+CBANK_lowl,fixed_rate,Productivity,0.00027
+CBANK_lowl,fixed_rate,Cost-push,5.2e-05
+CBANK_lowl,fixed_rate,Government spending,2.8e-05
+CBANK_lowl,logit_spread,All,0.002705
+CBANK_lowl,logit_spread,CBDC benefit,0
+CBANK_lowl,logit_spread,Inverse substitutability,0
+CBANK_lowl,logit_spread,Productivity,0.002089
+CBANK_lowl,logit_spread,Cost-push,0.000551
+CBANK_lowl,logit_spread,Government spending,6.4e-05
+CBANK_highl,fixed_rate,All,0.001268
+CBANK_highl,fixed_rate,CBDC benefit,1e-06
+CBANK_highl,fixed_rate,Inverse substitutability,1e-06
+CBANK_highl,fixed_rate,Productivity,0.000975
+CBANK_highl,fixed_rate,Cost-push,0.00019
+CBANK_highl,fixed_rate,Government spending,0.000101
+CBANK_highl,logit_spread,All,0.008954
+CBANK_highl,logit_spread,CBDC benefit,2e-06
+CBANK_highl,logit_spread,Inverse substitutability,2e-06
+CBANK_highl,logit_spread,Productivity,0.006917
+CBANK_highl,logit_spread,Cost-push,0.001823
+CBANK_highl,logit_spread,Government spending,0.000209

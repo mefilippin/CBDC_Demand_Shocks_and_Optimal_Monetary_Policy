@@ -1,0 +1,49 @@
+Scenario,Policy,Shock,CEPercent
+MBANK_base,fixed_rate,All,0.002963
+MBANK_base,fixed_rate,CBDC benefit,0.000724
+MBANK_base,fixed_rate,Inverse substitutability,1.1e-05
+MBANK_base,fixed_rate,Productivity,0.0021
+MBANK_base,fixed_rate,Cost-push,-8.1e-05
+MBANK_base,fixed_rate,Government spending,0.00021
+MBANK_base,logit_spread,All,0.003011
+MBANK_base,logit_spread,CBDC benefit,0.001427
+MBANK_base,logit_spread,Inverse substitutability,5.2e-05
+MBANK_base,logit_spread,Productivity,0.000146
+MBANK_base,logit_spread,Cost-push,0.002987
+MBANK_base,logit_spread,Government spending,-0.001601
+MBANK_eps_1_20,fixed_rate,All,0.003189
+MBANK_eps_1_20,fixed_rate,CBDC benefit,0.001086
+MBANK_eps_1_20,fixed_rate,Inverse substitutability,1.3e-05
+MBANK_eps_1_20,fixed_rate,Productivity,0.002038
+MBANK_eps_1_20,fixed_rate,Cost-push,-0.000147
+MBANK_eps_1_20,fixed_rate,Government spending,0.000199
+MBANK_eps_1_20,logit_spread,All,0.003614
+MBANK_eps_1_20,logit_spread,CBDC benefit,0.001907
+MBANK_eps_1_20,logit_spread,Inverse substitutability,-2e-06
+MBANK_eps_1_20,logit_spread,Productivity,0.000158
+MBANK_eps_1_20,logit_spread,Cost-push,0.003487
+MBANK_eps_1_20,logit_spread,Government spending,-0.001935
+CBANK_base,fixed_rate,All,0.000656
+CBANK_base,fixed_rate,CBDC benefit,0
+CBANK_base,fixed_rate,Inverse substitutability,0
+CBANK_base,fixed_rate,Productivity,0.000543
+CBANK_base,fixed_rate,Cost-push,5.4e-05
+CBANK_base,fixed_rate,Government spending,5.8e-05
+CBANK_base,logit_spread,All,0.005069
+CBANK_base,logit_spread,CBDC benefit,1e-06
+CBANK_base,logit_spread,Inverse substitutability,1e-06
+CBANK_base,logit_spread,Productivity,0.003922
+CBANK_base,logit_spread,Cost-push,0.001024
+CBANK_base,logit_spread,Government spending,0.000121
+CBANK_eps_1_20,fixed_rate,All,1.97e-10
+CBANK_eps_1_20,fixed_rate,CBDC benefit,0
+CBANK_eps_1_20,fixed_rate,Inverse substitutability,0
+CBANK_eps_1_20,fixed_rate,Productivity,0
+CBANK_eps_1_20,fixed_rate,Cost-push,-0
+CBANK_eps_1_20,fixed_rate,Government spending,0
+CBANK_eps_1_20,logit_spread,All,1.82e-09
+CBANK_eps_1_20,logit_spread,CBDC benefit,0
+CBANK_eps_1_20,logit_spread,Inverse substitutability,0
+CBANK_eps_1_20,logit_spread,Productivity,0
+CBANK_eps_1_20,logit_spread,Cost-push,0
+CBANK_eps_1_20,logit_spread,Government spending,0
